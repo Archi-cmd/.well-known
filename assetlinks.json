@@ -1,1 +1,8 @@
-https://archibaldfrederitch.shop/.well-known/assetlinks.json
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "shop.archibaldfrederitch.app",
+    "sha256_cert_fingerprints": ["9C:FC:F8:BD:58:E6:8F:E3:12:74:AE:5A:B1:E3:0B:CA:43:00:31:81:5B:A0:F5:05:A8:5C:76:8E:FB:2A:6C:30"]
+  }
+}]
